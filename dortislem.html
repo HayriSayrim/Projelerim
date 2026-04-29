@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JS 4 İşlem Hesap Makinesi</title>
+</head>
+
+<body>
+
+
+
+   1.Sayıyı Giriniz: <input type="number" id="sayi1">
+   2. Sayııy Giriniz: <input type="number" id="sayi2" >
+
+    <br><br>
+
+    <button onclick="topla()">Topla</button>
+    <button onclick="cikar()">Çıkar</button>
+    <button onclick="carp()">Çarp</button>
+    <button onclick="bol()">Böl</button>
+
+    <h3 id="sonuc">Sonuç: </h3>
+
+    <script>
+        function topla() {
+            let a = Number(document.getElementById("sayi1").value);
+            let b = Number(document.getElementById("sayi2").value);
+            document.getElementById("sonuc").innerHTML = "Sonuç: " + (a + b);
+        }
+
+        function cikar() {
+            let a = Number(document.getElementById("sayi1").value);
+            let b = Number(document.getElementById("sayi2").value);
+            document.getElementById("sonuc").innerHTML = "Sonuç: " + (a - b);
+        }
+
+        function carp() {
+            let a = Number(document.getElementById("sayi1").value);
+            let b = Number(document.getElementById("sayi2").value);
+            document.getElementById("sonuc").innerHTML = "Sonuç: " + (a * b);
+        }
+
+        function bol() {
+            let a = Number(document.getElementById("sayi1").value);
+            let b = Number(document.getElementById("sayi2").value);
+
+            if (b === 0) {
+                document.getElementById("sonuc").innerHTML = "Hata: 0'a bölünemez!";
+            } else {
+                document.getElementById("sonuc").innerHTML = "Sonuç: " + (a / b);
+            }
+        }
+    </script>
+
+</body>
+
+</html>
